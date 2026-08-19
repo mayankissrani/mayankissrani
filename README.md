@@ -1,246 +1,387 @@
+# Mayank Issrani — GitHub Profile README
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=220&section=header&text=Mayank%20Issrani&fontSize=45&fontColor=E9D5FF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Java%20%7C%20JavaScript%20%7C%20DSA&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:6d28d9,100:312e81&height=200&section=header&text=Mayank%20Issrani&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Java+%7C+JavaScript+%7C+Data+Structures;Building+Real-Time+%26+Test-Automated+Systems;Open+to+Graduate+Engineer+Trainee+Roles" alt="Typing SVG" />
-
-<br/>
-
-![Academic](https://img.shields.io/badge/B.Tech-Computer%20Science-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Year](https://img.shields.io/badge/Final%20Year-2026-7C3AED?style=for-the-badge)
-![Aggregate](https://img.shields.io/badge/Aggregate-83%25-A855F7?style=for-the-badge)
-![Location](https://img.shields.io/badge/Location-Kanpur%2C%20India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
+<a href="https://readme-typing-svg.demolab.com/">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Software+Engineering+Enthusiast;Backend+%26+Web+Developer;AI%2FML+Explorer;Linux+%26+Open+Source+Enthusiast;Building+and+Learning+Every+Day" alt="Typing SVG"/>
+</a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayankissrani)
-[![Email](https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayankissrani@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayankissrani)
+<img src="https://img.shields.io/badge/B.Tech-CSE%20%7C%20Cyber%20Security-6d28d9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PSIT-Kanpur-312e81?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Focus-Software%20Engineering-4c1d95?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Location-India-4338ca?style=for-the-badge"/>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=mayankissrani&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/mayankissrani?style=for-the-badge&color=6D28D9&labelColor=1e1b4b)
-![Stars](https://img.shields.io/github/stars/mayankissrani?style=for-the-badge&color=A855F7&labelColor=1e1b4b)
+<a href="https://www.linkedin.com/in/mayankissrani">
+<img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:mayankissrani@gmail.com">
+<img src="https://img.shields.io/badge/Email-312e81?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/mayankissrani">
+<img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/mayankissrani/">
+<img src="https://img.shields.io/badge/LeetCode-4c1d95?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+<a href="https://www.hackerrank.com/profile/mayankissrani">
+<img src="https://img.shields.io/badge/HackerRank-312e81?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=mayankissrani&label=PROFILE%20VIEWS&color=6d28d9&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/mayankissrani?label=FOLLOWERS&style=flat-square&color=4c1d95"/>
+<img src="https://img.shields.io/github/stars/mayankissrani?label=STARS&style=flat-square&color=312e81"/>
 
 </div>
 
-<br/>
+---
 
-## 🧬 About Me
+## About
 
-```
-const mayank = {
-    role: "Full Stack Developer & CS Final-Year Student",
-    institute: "Pranveer Singh Institute of Technology",
-    focus: ["Full-Stack Web Development", "Data Structures & Algorithms", "Test Automation"],
-    languages: ["Java", "JavaScript", "C++", "Python"],
-    currentlyBuilding: "Real-time & end-to-end tested web applications",
-    mindset: "Ship clean, tested, production-shaped code"
-};
-```
+I am a Computer Science student specializing in **Cyber Security**, with a strong interest in software engineering, backend development, AI/ML, Linux, and problem solving.
 
-I'm a final-year Computer Science student who builds full-stack products end to end — from real-time backend systems to the UI that sits on top of them — and pressure-tests them with automated E2E pipelines rather than shipping and hoping. I care about code that reads clean, is covered by tests, and holds up outside a demo.
+I enjoy understanding how systems work under the hood and turning ideas into practical software. My current learning path combines **Java for DSA and software engineering**, **Python/Django for backend development**, **SQL for data management**, and **Linux/Git for development and systems workflows**.
 
-**🎯 Open To:**
-- Graduate Engineer Trainee (GET) and entry-level Software Engineer roles
-- Full-stack development opportunities (JavaScript/Java ecosystems)
-- Roles involving backend systems, APIs, and quality/test engineering
+I am particularly interested in building reliable applications, improving my engineering fundamentals, exploring AI-powered systems, and continuously expanding my technical skill set.
 
-<br/>
+### Open To
 
-## 🛠️ Tech Stack
+* Software Engineering Internships
+* Backend Development Opportunities
+* Python / Django Projects
+* Java & DSA Collaboration
+* AI/ML Projects
+* Open Source Contributions
+* Collaborative Engineering Projects
 
-**Languages**
+---
 
-<img src="https://skillicons.dev/icons?i=java,cpp,py,js,ts&theme=dark" />
+## Tech Stack
 
-**Frontend**
+### Languages
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,sql,bash"/>
+</p>
 
-**Backend & Databases**
+### Frontend
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js"/>
+</p>
 
-**Cloud, DevOps & Tooling**
+### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vscode&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=django,python,mysql,postgres"/>
+</p>
 
-<br/>
+### Cloud, DevOps & Tooling
 
-## 🚀 Featured Projects
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker,vscode,neovim"/>
+</p>
+
+---
+
+## AI / ML Expertise
+
+| Domain                     | Proficiency  | Details                                            |
+| -------------------------- | ------------ | -------------------------------------------------- |
+| Computer Vision            | Intermediate | OpenCV, MediaPipe, object detection workflows      |
+| Object Detection           | Intermediate | YOLO-based real-time detection                     |
+| Python for AI/ML           | Intermediate | Python-based ML experimentation and automation     |
+| AI Application Development | Learning     | Exploring practical AI-powered applications        |
+| Machine Learning           | Learning     | Building foundational understanding of ML concepts |
+| LLM / AI Systems           | Learning     | Exploring modern AI and LLM-based development      |
+
+---
+
+## Featured Projects
 
 <details>
-<summary><b>💬 Real-Time Chat Application</b></summary>
+<summary><b>Silent SOS — Discreet Emergency Alert System</b></summary>
+
 <br/>
 
-A full-stack, real-time messaging application with persistent chat history, media sharing, and a type-safe form layer end to end.
+A Django-based emergency alert system designed to provide discreet ways of triggering an emergency notification without requiring conventional interaction.
 
-| | |
-|---|---|
-| **Stack** | Next.js, Node.js, Socket.io, PostgreSQL, Docker, Cloudinary, React Hook Form, Zod |
-| **Scale** | Bidirectional real-time messaging via WebSocket connections (Socket.io) |
-| **Performance** | Containerized services via Docker for consistent local/prod parity |
-| **Security** | Schema-validated inputs (Zod) and typed form handling (React Hook Form) |
-| **Impact** | Personal full-stack showcase demonstrating real-time architecture end to end |
-| **Repository** | [realtime-chat-application](https://github.com/mayankissrani/realtime-chat-application) |
+| Attribute       | Details                                                    |
+| --------------- | ---------------------------------------------------------- |
+| **Stack**       | Python, Django, OpenCV, MediaPipe, Twilio, SMTP            |
+| **Scale**       | Real-time emergency alert application                      |
+| **Performance** | Real-time gesture/anomaly detection workflow               |
+| **Security**    | Discreet activation and controlled emergency notifications |
+| **Impact**      | Enables silent emergency communication                     |
+| **Repository**  | [GitHub Profile](https://github.com/mayankissrani)         |
 
-Built to go beyond CRUD — the focus was on real-time data flow (Socket.io event architecture), persistent relational storage (PostgreSQL), and media handling (Cloudinary) wired together in a single deployable, containerized stack.
+### Engineering Focus
+
+* Real-time gesture recognition using MediaPipe and OpenCV
+* Django-based backend architecture
+* Emergency notification workflows
+* Twilio integration for alerts
+* SMTP-based notification support
+* Designed around discreet emergency scenarios
+* Exploring multiple activation methods including gestures and shortcuts
 
 </details>
 
 <details>
-<summary><b>🧪 E2E Test Automation Framework</b></summary>
+<summary><b>Real-Time Object Detection</b></summary>
+
 <br/>
 
-An end-to-end test automation framework built around SauceDemo, wired into CI so every change is verified automatically.
+A computer-vision project focused on detecting objects from real-time video using a YOLO-based detection pipeline.
 
-| | |
-|---|---|
-| **Stack** | Playwright, TypeScript, GitHub Actions |
-| **Scale** | Automated regression suite covering core user flows |
-| **Performance** | Runs on every push/PR via GitHub Actions CI pipeline |
-| **Security** | Isolated CI runs with no manual test-environment steps |
-| **Impact** | Removes manual regression testing from the release loop |
-| **Repository** | [saucedemo-e2e-tests](https://github.com/mayankissrani/saucedemo-e2e-tests) |
+| Attribute       | Details                                            |
+| --------------- | -------------------------------------------------- |
+| **Stack**       | Python, OpenCV, YOLO, cvlib                        |
+| **Scale**       | Real-time computer vision application              |
+| **Performance** | Real-time object detection pipeline                |
+| **Security**    | Vision-processing workflow                         |
+| **Impact**      | Practical implementation of object detection       |
+| **Repository**  | [GitHub Profile](https://github.com/mayankissrani) |
 
-Built to practice production-style QA engineering: Playwright for reliable browser automation, TypeScript for type-safe test code, and GitHub Actions so the suite runs unattended on every commit.
+### Engineering Focus
+
+* Real-time video processing
+* YOLO-based object detection
+* OpenCV integration
+* Python computer-vision workflows
+* Model configuration and inference
+* Practical experimentation with AI/ML pipelines
 
 </details>
 
 <details>
-<summary><b>📰 Django News App</b></summary>
+<summary><b>Django News Application</b></summary>
+
 <br/>
 
-A news application built on Django, exploring server-rendered CRUD architecture in Python.
+A Django-based web application with article and comment functionality, focused on backend development and web application architecture.
 
-| | |
-|---|---|
-| **Stack** | Python, Django |
-| **Scale** | Django ORM-backed content management |
-| **Performance** | Server-side rendering via Django's template engine |
-| **Security** | Django's built-in request/form validation |
-| **Impact** | Foundational project for learning Python web frameworks |
-| **Repository** | [django-news-app](https://github.com/mayankissrani/django-news-app) |
+| Attribute       | Details                                            |
+| --------------- | -------------------------------------------------- |
+| **Stack**       | Python, Django, HTML, CSS, Bootstrap               |
+| **Scale**       | Full-stack web application                         |
+| **Performance** | Server-rendered Django application                 |
+| **Security**    | Django application security model                  |
+| **Impact**      | Practical backend and web-development experience   |
+| **Repository**  | [GitHub Profile](https://github.com/mayankissrani) |
+
+### Engineering Focus
+
+* Django application architecture
+* Article and comment functionality
+* Database-backed application development
+* UI styling and responsive layouts
+* Bootstrap / Bootswatch integration
+* Backend and frontend integration
 
 </details>
 
-<br/>
+---
 
-## 🎓 Education
+## Experience
 
-**B.Tech, Computer Science** — Pranveer Singh Institute of Technology
-`Final Year` · `Aggregate: 83%`
+### Software Engineering Experience
 
-Coursework and self-study spanning Data Structures & Algorithms, Object-Oriented Programming (Java, C++), Operating Systems (Linux/Ubuntu, dual-boot environments), and full-stack web development.
+**Currently building experience through academic, personal, and project-based development**
 
-<br/>
+I do not currently have formal professional work experience. My development experience is primarily focused on personal projects, academic work, coding practice, and continuous technical learning.
 
-## 📜 Certifications
+### Current Scope
 
-> ⚠️ Two certifications on file — titles pending confirmation. Replace the placeholders below once confirmed.
+* Backend development with Django
+* Java and Data Structures & Algorithms
+* SQL and relational databases
+* Linux and command-line workflows
+* AI/ML experimentation
+* Git and GitHub-based development
+* Full-stack web application development
 
-| Certification | Link |
-|---|---|
-| [Certification Title — TBD] | [View Certificate](https://drive.google.com/file/d/1_cj6_6Sm9bIgRZgWWXX_8m9TlOv33ttd/view?usp=drive_link) |
-| [Certification Title — TBD] | [View Certificate](https://drive.google.com/file/d/1_0dNgPcZ-MaZqOtJzC8C96SYxRa1KlKR/view?usp=drive_link) |
+---
 
-<br/>
-
-## 💻 Coding Profiles
+## Achievements
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-35%20Problems%20Solved-6D28D9?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/mayankissrani/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-7C3AED?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/mayankissrani)
+| Recognition                        | Details                                                                   |
+| ---------------------------------- | ------------------------------------------------------------------------- |
+| **HackerRank SQL Certification**   | Successfully passed the HackerRank SQL (Intermediate) skill certification |
+| **Linux Foundation Certification** | Successfully completed Introduction to Linux (LFS101)                     |
+
+</div>
+
+---
+
+## Certifications
+
+### HackerRank
+
+<a href="https://drive.google.com/file/d/1_cj6_6Sm9bIgRZgWWXX_8m9TlOv33ttd/view">
+<img src="https://img.shields.io/badge/SQL%20(Intermediate)-HackerRank-6d28d9?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+**Earned:** August 19, 2026
+**Certificate ID:** `4789E9E19BB8`
+
+The certificate confirms successful completion of the HackerRank SQL (Intermediate) skill certification test.
+
+### Linux Foundation
+
+<a href="https://drive.google.com/file/d/1_0dNgPcZ-MaZqOtJzC8C96SYxRa1KlKR/view">
+<img src="https://img.shields.io/badge/Introduction%20to%20Linux-LFS101-312e81?style=for-the-badge&logo=linux&logoColor=white"/>
+</a>
+
+**Provider:** The Linux Foundation
+**Course:** Introduction to Linux (LFS101)
+**Completed:** August 19, 2026
+**Certificate ID:** `LF-b32ke6a1ts`
+
+---
+
+## Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/mayankissrani/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-6d28d9?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/mayankissrani">
+<img src="https://img.shields.io/badge/HackerRank-Profile-312e81?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=mayankissrani&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=7c3aed&text_color=c9d1d9&ring_color=6d28d9"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankissrani&layout=compact&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9"/>
 
 </div>
 
 <br/>
 
-## 📊 GitHub Analytics
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mayankissrani&show_icons=true&count_private=true&bg_color=0D1117&title_color=A855F7&text_color=C4B5FD&icon_color=7C3AED&border_color=6D28D9&hide_border=false" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mayankissrani&background=0D1117&stroke=6D28D9&ring=A855F7&fire=A855F7&currStreakLabel=C4B5FD&sideLabels=C4B5FD&currStreakNum=E9D5FF&sideNums=E9D5FF&dates=7C3AED&hide_border=false" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayankissrani&layout=compact&bg_color=0D1117&title_color=A855F7&text_color=C4B5FD&border_color=6D28D9&hide_border=false" width="49%"/>
+<img src="https://streak-stats.demolab.com?user=mayankissrani&theme=dark&hide_border=true&background=0D1117&ring=8B5CF6&fire=6D28D9&currStreakLabel=8B5CF6" width="70%"/>
 
 </div>
 
-<br/>
+---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mayankissrani&theme=algolia&no-frame=true&row=1&column=6&margin-w=8" />
-
-</div>
-
-<br/>
-
-## 📈 Contribution Activity
+## GitHub Trophies
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayankissrani&bg_color=0D1117&color=A855F7&line=7C3AED&point=E9D5FF&area=true&hide_border=true" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=mayankissrani&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7"/>
 
 </div>
 
-<br/>
+---
 
-## 🐍 Contribution Snake
+## Contribution Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayankissrani/mayankissrani/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/mayankissrani/mayankissrani/output/github-contribution-grid-snake.svg" />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayankissrani&bg_color=0d1117&color=c9d1d9&line=7c3aed&point=8b5cf6&area=true&hide_border=true" width="100%"/>
 
 </div>
 
-<br/>
+---
 
-## 🔭 Current Focus
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mayankissrani/mayankissrani/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## Current Focus
 
 ```yaml
 learning:
-  - Advanced Java (OOP internals, dynamic vs static binding)
+  - Java
   - Data Structures & Algorithms
-  - System design fundamentals
+  - SQL
+  - Backend Development
+  - Linux
+  - System Design Fundamentals
+  - AI/ML
+
 building:
-  - Full-stack web applications (Next.js / Node.js)
-  - Test automation frameworks (Playwright)
+  - Django Applications
+  - Computer Vision Projects
+  - Backend APIs
+  - Practical AI Applications
+
 exploring:
-  - AI-assisted development tooling
-  - Modern JavaScript/TypeScript ecosystems
-openTo:
-  - Graduate Engineer Trainee (GET) roles
-  - Entry-level Software Engineer positions
+  - Spring Boot
+  - DevOps
+  - MLOps
+  - LLM Applications
+  - Open Source
+
+open_to:
+  - Software Engineering Internships
+  - Backend Development
+  - AI/ML Projects
+  - Open Source Collaboration
+  - Technical Projects
 ```
 
-<br/>
+---
 
-## 📫 Connect With Me
+## Connect
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-mayankissrani%40gmail.com-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mayankissrani@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mayankissrani-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayankissrani)
-[![GitHub](https://img.shields.io/badge/GitHub-mayankissrani-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayankissrani)
+<a href="mailto:mayankissrani@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-mayankissrani%40gmail.com-6d28d9?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/mayankissrani">
+<img src="https://img.shields.io/badge/LinkedIn-Mayank%20Issrani-312e81?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/mayankissrani">
+<img src="https://img.shields.io/badge/GitHub-mayankissrani-1e1b4b?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/mayankissrani/">
+<img src="https://img.shields.io/badge/LeetCode-mayankissrani-4c1d95?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/mayankissrani">
+<img src="https://img.shields.io/badge/HackerRank-mayankissrani-4338ca?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
 
 </div>
 
-<br/>
+---
 
 <div align="center">
 
-*"Code that isn't tested is just a guess."*
+> **"Build with curiosity. Learn with consistency. Engineer with purpose."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:1e1b4b&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:4c1d95&height=120&section=footer" width="100%"/>
 
 </div>
